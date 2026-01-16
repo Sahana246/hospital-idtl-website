@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Medicine Availability</title>
+
+  <script>
+    function checkMedicine() {
+      var medicine = document.getElementById("med").value.trim().toLowerCase();
+      var result = document.getElementById("result");
+
+      if (medicine === "paracetamol" || medicine === "azithromycin") {
+        result.innerHTML = "Status: PREPARING ⏳";
+        result.style.color = "orange";
+
+        setTimeout(function () {
+          result.innerHTML =
+            "Status: READY ✅<br>Please collect from pharmacy";
+          result.style.color = "green";
+        }, 3000);
+      } else {
+        result.innerHTML = "Status: NOT AVAILABLE ❌";
+        result.style.color = "red";
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <h2>Check Medicine Availability</h2>
+
+  <input type="text" id="med" placeholder="Enter Medicine Name">
+  <br><br>
+
+  <button onclick="checkMedicine()">Check</button>
+
+  <p id="result"></p>
+
+  <br>
+  <a href="index.html"><button>⬅ Back to Home</button></a>
+</body>
+</html>

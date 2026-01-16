@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pharmacy Panel</title>
+
+  <script>
+    function markReady() {
+      var status = document.getElementById("status");
+      status.innerHTML = "Status: READY ✅";
+      status.style.color = "green";
+    }
+  </script>
+</head>
+
+<body>
+  <h2>Pharmacy Dashboard</h2>
+
+  <p id="status" style="color:orange;">
+    Status: PREPARING ⏳
+  </p>
+
+  <button onclick="markReady()">Mark as Ready</button>
+
+  <br><br>
+  <a href="index.html"><button>⬅ Back to Home</button></a>
+</body>
+</html>
